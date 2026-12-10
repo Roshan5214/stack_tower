@@ -6,7 +6,7 @@ const setup = () => {
     const screen = {
         width: 400,
         height: 400,
-        title: "CATCH THE BALL",
+        title: "STACK TOWER",
         fps: 60,
     };
 
